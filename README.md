@@ -19,3 +19,5 @@ In another terminal run the frontend server
 ```
 pnpm dev
 ```
+
+##Deploy disponivel em: https://gallery-plus-frontend.onrender.com/
